@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Matches getExternalFilesDir(...) so exported maps can be shared via FileProvider. -->
+    <external-files-path
+        name="exports"
+        path="exports/" />
+    <!-- Fallback when external storage is unavailable (export writes to filesDir/exports). -->
+    <files-path
+        name="exports_internal"
+        path="exports/" />
+</paths>

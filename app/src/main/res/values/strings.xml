@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LANYX</string>
+    <string name="title_settings">Settings</string>
+
+    <!-- Controls -->
+    <string name="action_start">START</string>
+    <string name="action_pause">PAUSE</string>
+    <string name="action_clear">CLEAR</string>
+    <string name="action_export">EXPORT</string>
+    <string name="action_settings">CFG</string>
+    <string name="action_follow">FOLLOW</string>
+    <string name="action_retry">RETRY TRACKING</string>
+    <string name="action_close">Close app</string>
+    <string name="action_record">REC</string>
+    <string name="action_record_stop">STOP</string>
+    <string name="action_replay">REPLAY</string>
+    <string name="action_sweep">SWEEP</string>
+    <string name="action_seg">SEG</string>
+
+    <!-- Segmentation overlay -->
+    <string name="seg_hidden">Segmentation: hidden</string>
+    <string name="seg_visible">Segmentation: on (cyan=white, amber=yellow)</string>
+    <string name="seg_fullscreen">Segmentation: fullscreen</string>
+
+    <!-- Parameter sweep -->
+    <string name="sweep_running">Sweeping… %1$d/%2$d</string>
+    <string name="sweep_results_title">Sweep results — tap to apply</string>
+    <string name="sweep_applied">Applied: %1$s</string>
+    <string name="sweep_busy">Replay/sweep already running.</string>
+
+    <!-- Auto start/stop settings -->
+    <string name="set_section_auto">Auto start/stop</string>
+    <string name="set_auto_enabled">Auto start/stop by speed</string>
+    <string name="set_auto_start_speed">Auto-start speed (m/s)</string>
+    <string name="set_auto_stop_speed">Auto-stop speed (m/s)</string>
+    <string name="set_auto_stop_delay">Auto-stop delay (s)</string>
+
+    <!-- Overlay + clips -->
+    <string name="set_section_overlay">Segmentation overlay</string>
+    <string name="set_overlay_opacity">Overlay opacity (0.1–1.0)</string>
+    <string name="set_manage_clips">Manage recorded clips</string>
+    <string name="clips_none">No recorded clips.</string>
+    <string name="clips_title">Recorded clips (tap to delete)</string>
+    <string name="clips_busy">Stop recording/replay first.</string>
+    <string name="clips_deleted">Deleted %1$s</string>
+    <string name="clip_action_dataset">Export ML dataset</string>
+    <string name="clip_action_delete">Delete</string>
+    <string name="dataset_running">Exporting ML dataset…</string>
+    <string name="dataset_done">Dataset exported: %1$s</string>
+
+    <!-- Record &amp; replay -->
+    <string name="record_started">Recording clip…</string>
+    <string name="record_saved">Saved clip: %1$s (%2$d frames)</string>
+    <string name="record_none">No clip recorded.</string>
+    <string name="replay_none">No recorded clips yet.</string>
+    <string name="replay_pick">Replay clip (replaces current map)</string>
+    <string name="replay_running">Replaying… %1$d frames</string>
+    <string name="replay_done">Replayed %1$d frames</string>
+    <string name="replay_busy">Replay already running.</string>
+    <string name="no_share_app">No app available to share the export.</string>
+    <string name="no_settings_app">Could not open app settings.</string>
+
+    <!-- Status -->
+    <string name="tracking_lost">TRACKING LOST</string>
+    <string name="tracking_init">INITIALIZING</string>
+    <string name="ground_pending">LEVELING GROUND PLANE…</string>
+    <string name="ground_progress">LEVELING GROUND %1$d/%2$d</string>
+    <string name="gl_init_failed">GRAPHICS INIT FAILED</string>
+
+    <!-- Resume session -->
+    <string name="resume_title">Resume session?</string>
+    <string name="resume_message">A previous map was found (%1$d cells). Resume it or start fresh?</string>
+    <string name="resume_yes">Resume</string>
+    <string name="resume_no">New</string>
+
+    <!-- Detector -->
+    <string name="detector_tflite_unavailable">TFLite n/a</string>
+
+    <!-- Permission rationale -->
+    <string name="perm_title">Permissions required</string>
+    <string name="perm_rationale">LANYX needs the camera for AR tracking and lane detection, and precise location to geo-anchor the map. Location is used for loose georeferencing only.</string>
+    <string name="perm_grant">Grant</string>
+    <string name="perm_settings">Open settings</string>
+    <string name="perm_retry">Retry</string>
+    <string name="perm_denied_camera">Camera permission is required to run.</string>
+    <string name="perm_permanent_title">Camera permission needed</string>
+    <string name="perm_permanent_message">Camera access is required for AR tracking and is currently denied. Enable it in app settings, then return to LANYX.</string>
+
+    <!-- ARCore availability -->
+    <string name="ar_not_supported">This device does not support ARCore. LANYX cannot run.</string>
+    <string name="ar_not_installed">Google Play Services for AR is required.</string>
+    <string name="ar_install_failed">ARCore installation was declined or failed.</string>
+    <string name="ar_apk_too_old">Please update Google Play Services for AR.</string>
+    <string name="ar_sdk_too_old">Please update LANYX.</string>
+    <string name="ar_camera_unavailable">Camera is unavailable. Close other camera apps and retry.</string>
+    <string name="ar_unknown_error">Could not initialize ARCore.</string>
+
+    <!-- Export -->
+    <string name="export_empty">Nothing to export yet.</string>
+    <string name="export_done">Exported map (%1$d cells)</string>
+    <string name="export_done_no_png">Exported %1$d cells (PNG snapshot failed)</string>
+    <string name="export_failed">Export failed: %1$s</string>
+    <string name="export_share">Share LANYX map</string>
+
+    <!-- Settings labels -->
+    <string name="set_mount_height">Mount height (m)</string>
+    <string name="set_max_lift_range">Max lift range (m)</string>
+    <string name="set_min_lift_range">Min lift range (m)</string>
+    <string name="set_inference_stride">Inference stride (every Nth frame)</string>
+    <string name="set_seg_threshold">Segmentation threshold</string>
+    <string name="set_grid_cell_size">Grid cell size (m)</string>
+    <string name="set_roi_top_fraction">ROI top fraction skipped</string>
+    <string name="set_detector_mode">Detector mode</string>
+    <string name="set_follow_default">Follow vehicle by default</string>
+    <string name="set_max_speed">Max mapping speed (m/s)</string>
+    <string name="set_detector_classical">Classical (HSV)</string>
+    <string name="set_detector_tflite">TFLite / LiteRT</string>
+    <string name="set_section_geometry">Geometry</string>
+    <string name="set_section_detector">Detector</string>
+    <string name="set_section_map">Map</string>
+    <string name="set_reset">Reset to defaults</string>
+</resources>

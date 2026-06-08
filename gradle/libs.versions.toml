@@ -1,0 +1,67 @@
+[versions]
+# --- Build toolchain (resolved against live Google Maven / release notes, mid-2026) ---
+# Kotlin is built into AGP 9+ (android.builtInKotlin), so there is no separate Kotlin plugin.
+agp = "9.2.0"
+
+# --- AndroidX / Material ---
+# NOTE: the absolute-latest AndroidX (e.g. core 1.19.0) now requires compileSdk 37 (Android 17
+# preview), which AGP 9.2 (max compileSdk 36.1) cannot target. These are the latest versions that
+# compile against API 36 and below.
+coreKtx = "1.13.1"
+appcompat = "1.7.0"
+material = "1.12.0"
+constraintlayout = "2.1.4"
+activity = "1.9.3"
+lifecycle = "2.8.7"
+datastore = "1.1.1"
+
+# --- Coroutines ---
+coroutines = "1.9.0"
+
+# --- ARCore (Google Maven, NOT Maven Central) ---
+arcore = "1.54.0"
+
+# --- LiteRT V1 line: keeps the org.tensorflow.lite.* Interpreter + GpuDelegate API.
+#     Do NOT bump to 2.x — V2 removed org.tensorflow.lite.Interpreter. ---
+litert = "1.4.2"
+
+# --- Google Play services ---
+playLocation = "21.3.0"
+
+# --- Logging ---
+timber = "5.0.1"
+
+# --- Test ---
+junit = "4.13.2"
+androidxJunit = "1.2.1"
+espresso = "3.6.1"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+androidx-activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "activity" }
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycle" }
+androidx-datastore-preferences = { group = "androidx.datastore", name = "datastore-preferences", version.ref = "datastore" }
+
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
+kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "coroutines" }
+kotlinx-coroutines-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "coroutines" }
+
+arcore = { group = "com.google.ar", name = "core", version.ref = "arcore" }
+
+litert = { group = "com.google.ai.edge.litert", name = "litert", version.ref = "litert" }
+litert-gpu = { group = "com.google.ai.edge.litert", name = "litert-gpu", version.ref = "litert" }
+litert-gpu-api = { group = "com.google.ai.edge.litert", name = "litert-gpu-api", version.ref = "litert" }
+
+play-services-location = { group = "com.google.android.gms", name = "play-services-location", version.ref = "playLocation" }
+
+timber = { group = "com.jakewharton.timber", name = "timber", version.ref = "timber" }
+
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "androidxJunit" }
+espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espresso" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }

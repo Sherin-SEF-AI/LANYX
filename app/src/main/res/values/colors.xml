@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Operational Materialism: matte near-black surfaces, one earned accent. -->
+    <color name="surface_black">#0A0A0B</color>
+    <color name="surface_panel">#101013</color>
+    <color name="surface_raised">#16161A</color>
+    <color name="hairline">#26262B</color>
+
+    <color name="text_primary">#E6E6E6</color>
+    <color name="text_secondary">#9A9AA2</color>
+    <color name="text_dim">#5E5E66</color>
+
+    <!-- The single earned accent: active/recording state + live pose marker. -->
+    <color name="accent">#FF6A00</color>
+    <color name="accent_dim">#7A3300</color>
+
+    <color name="status_ok">#4FB477</color>
+    <color name="status_warn">#D8A200</color>
+    <color name="status_bad">#C8503C</color>
+
+    <!-- Map shading ramp endpoints (cell weight low -> high). -->
+    <color name="map_grid">#1C1C20</color>
+    <color name="map_cell_low">#2E5C46</color>
+    <color name="map_cell_high">#7CF2B0</color>
+    <color name="trajectory">#3D7DCC</color>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

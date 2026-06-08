@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface_black"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- GEOMETRY -->
+        <TextView style="@style/Lanyx.Stat" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:text="@string/set_section_geometry" android:textColor="@color/accent" android:textSize="13sp" />
+        <View style="@style/Lanyx.Divider" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="6dp" />
+
+        <TextView style="@style/Lanyx.Stat.Dim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/set_mount_height" />
+        <EditText android:id="@+id/etMountHeight" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fontFamily="monospace" android:textColor="@color/text_primary" android:inputType="numberDecimal" android:importantForAutofill="no" />
+
+        <TextView style="@style/Lanyx.Stat.Dim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/set_max_lift_range" />
+        <EditText android:id="@+id/etMaxLift" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fontFamily="monospace" android:textColor="@color/text_primary" android:inputType="numberDecimal" android:importantForAutofill="no" />
+
+        <TextView style="@style/Lanyx.Stat.Dim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/set_min_lift_range" />
+        <EditText android:id="@+id/etMinLift" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fontFamily="monospace" android:textColor="@color/text_primary" android:inputType="numberDecimal" android:importantForAutofill="no" />
+
+        <TextView style="@style/Lanyx.Stat.Dim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/set_max_speed" />
+        <EditText android:id="@+id/etMaxSpeed" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fontFamily="monospace" android:textColor="@color/text_primary" android:inputType="numberDecimal" android:importantForAutofill="no" />
+
+        <!-- DETECTOR -->
+        <TextView style="@style/Lanyx.Stat" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="@string/set_section_detector" android:textColor="@color/accent" android:textSize="13sp" />
+        <View style="@style/Lanyx.Divider" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="6dp" />
+
+        <TextView style="@style/Lanyx.Stat.Dim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/set_detector_mode" />
+        <RadioGroup android:id="@+id/rgDetector" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <RadioButton android:id="@+id/rbClassical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:fontFamily="monospace" android:textColor="@color/text_primary" android:text="@string/set_detector_classical" />
+            <RadioButton android:id="@+id/rbTflite" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginStart="16dp" android:fontFamily="monospace" android:textColor="@color/text_primary" android:text="@string/set_detector_tflite" />
+        </RadioGroup>
+
+        <TextView style="@style/Lanyx.Stat.Dim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/set_seg_threshold" />
+        <EditText android:id="@+id/etSegThreshold" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fontFamily="monospace" android:textColor="@color/text_primary" android:inputType="numberDecimal" android:importantForAutofill="no" />
+
+        <TextView style="@style/Lanyx.Stat.Dim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/set_inference_stride" />
+        <EditText android:id="@+id/etStride" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fontFamily="monospace" android:textColor="@color/text_primary" android:inputType="number" android:importantForAutofill="no" />
+
+        <TextView style="@style/Lanyx.Stat.Dim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/set_roi_top_fraction" />
+        <EditText android:id="@+id/etRoiTop" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fontFamily="monospace" android:textColor="@color/text_primary" android:inputType="numberDecimal" android:importantForAutofill="no" />
+
+        <TextView style="@style/Lanyx.Stat.Dim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="TFLite model asset / input W x H" />
+        <EditText android:id="@+id/etModelAsset" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fontFamily="monospace" android:textColor="@color/text_primary" android:inputType="text" android:importantForAutofill="no" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <EditText android:id="@+id/etInputW" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                android:fontFamily="monospace" android:textColor="@color/text_primary" android:inputType="number" android:importantForAutofill="no" />
+            <EditText android:id="@+id/etInputH" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                android:layout_marginStart="8dp" android:fontFamily="monospace" android:textColor="@color/text_primary" android:inputType="number" android:importantForAutofill="no" />
+        </LinearLayout>
+
+        <!-- MAP -->
+        <TextView style="@style/Lanyx.Stat" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="@string/set_section_map" android:textColor="@color/accent" android:textSize="13sp" />
+        <View style="@style/Lanyx.Divider" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="6dp" />
+
+        <TextView style="@style/Lanyx.Stat.Dim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/set_grid_cell_size" />
+        <EditText android:id="@+id/etCellSize" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fontFamily="monospace" android:textColor="@color/text_primary" android:inputType="numberDecimal" android:importantForAutofill="no" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swFollow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fontFamily="monospace"
+            android:text="@string/set_follow_default"
+            android:textColor="@color/text_primary" />
+
+        <!-- AUTO START/STOP -->
+        <TextView style="@style/Lanyx.Stat" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="@string/set_section_auto" android:textColor="@color/accent" android:textSize="13sp" />
+        <View style="@style/Lanyx.Divider" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="6dp" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swAuto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:text="@string/set_auto_enabled"
+            android:textColor="@color/text_primary" />
+
+        <TextView style="@style/Lanyx.Stat.Dim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/set_auto_start_speed" />
+        <EditText android:id="@+id/etAutoStartSpeed" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fontFamily="monospace" android:textColor="@color/text_primary" android:inputType="numberDecimal" android:importantForAutofill="no" />
+
+        <TextView style="@style/Lanyx.Stat.Dim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/set_auto_stop_speed" />
+        <EditText android:id="@+id/etAutoStopSpeed" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fontFamily="monospace" android:textColor="@color/text_primary" android:inputType="numberDecimal" android:importantForAutofill="no" />
+
+        <TextView style="@style/Lanyx.Stat.Dim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/set_auto_stop_delay" />
+        <EditText android:id="@+id/etAutoStopDelay" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fontFamily="monospace" android:textColor="@color/text_primary" android:inputType="numberDecimal" android:importantForAutofill="no" />
+
+        <!-- SEGMENTATION OVERLAY -->
+        <TextView style="@style/Lanyx.Stat" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="@string/set_section_overlay" android:textColor="@color/accent" android:textSize="13sp" />
+        <View style="@style/Lanyx.Divider" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="6dp" />
+
+        <TextView style="@style/Lanyx.Stat.Dim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/set_overlay_opacity" />
+        <EditText android:id="@+id/etOverlayOpacity" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fontFamily="monospace" android:textColor="@color/text_primary" android:inputType="numberDecimal" android:importantForAutofill="no" />
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnManageClips" style="@style/Lanyx.Button"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:text="@string/set_manage_clips" />
+
+        <!-- ACTIONS -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnReset" style="@style/Lanyx.Button"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/set_reset" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnSave" style="@style/Lanyx.Button"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                android:layout_marginStart="8dp" android:text="SAVE"
+                app:strokeColor="@color/accent" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

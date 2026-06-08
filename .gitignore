@@ -1,0 +1,32 @@
+# Build outputs
+build/
+app/build/
+*/build/
+
+# Gradle / Kotlin caches
+.gradle/
+.kotlin/
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Packaged artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Recorded clips / exports / datasets (large, device-generated)
+*.lanyxrec
+exports/
+dataset_*/
+
+# OS cruft / misc
+.DS_Store
+*.log
+tools/__pycache__/
